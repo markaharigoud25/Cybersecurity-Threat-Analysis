@@ -1,0 +1,501 @@
+Month,Attack_Type,Industry,Severity,Loss_Lakhs
+Jun,DDoS,Banking,Medium,37
+Dec,Ransomware,Education,Medium,184
+Oct,Malware,E-commerce,Low,44
+Aug,SQL Injection,Government,Medium,69
+Mar,DDoS,E-commerce,Medium,37
+Mar,Phishing,Government,Medium,18
+Jan,Brute Force,Government,Medium,28
+Nov,SQL Injection,E-commerce,Medium,24
+Sep,Insider Threat,Banking,Medium,99
+Oct,DDoS,Education,High,25
+Jan,DDoS,Banking,High,63
+Dec,Malware,IT Services,High,40
+Nov,Brute Force,IT Services,Critical,14
+Apr,Brute Force,Banking,Low,29
+Mar,Phishing,Government,Low,17
+Mar,Phishing,IT Services,Low,10
+May,Malware,Banking,Medium,53
+Aug,SQL Injection,Education,High,59
+Jul,Insider Threat,IT Services,Low,75
+May,Phishing,Banking,Critical,24
+Sep,Ransomware,Government,Low,131
+Mar,Malware,Healthcare,Critical,52
+May,Insider Threat,IT Services,Medium,76
+Jun,Brute Force,IT Services,Low,25
+Jul,SQL Injection,IT Services,Medium,64
+Oct,Malware,Education,Low,42
+Apr,Malware,E-commerce,Low,36
+Aug,Phishing,E-commerce,Medium,11
+Aug,Phishing,Healthcare,High,10
+Jan,Brute Force,E-commerce,Medium,19
+Sep,SQL Injection,Banking,Medium,46
+Mar,Insider Threat,Education,Medium,94
+Feb,Insider Threat,Banking,High,39
+Dec,Ransomware,Banking,Low,192
+Dec,SQL Injection,Banking,Medium,62
+Nov,Insider Threat,Government,Low,90
+May,Brute Force,Healthcare,Low,25
+Feb,Phishing,Government,High,30
+Sep,Malware,Banking,Low,53
+Jul,Phishing,Healthcare,Medium,18
+Mar,Insider Threat,Education,High,76
+Jul,DDoS,E-commerce,Low,46
+Jan,Phishing,Healthcare,Medium,25
+Dec,DDoS,Government,Low,27
+Apr,DDoS,E-commerce,Critical,14
+Sep,Malware,Government,Medium,12
+May,Phishing,Banking,High,27
+Aug,DDoS,Banking,Medium,35
+Aug,Ransomware,E-commerce,Low,98
+Mar,SQL Injection,Banking,Medium,33
+Dec,Ransomware,E-commerce,Critical,164
+Oct,Brute Force,Education,Medium,29
+Dec,Ransomware,IT Services,High,134
+Dec,Ransomware,E-commerce,High,177
+Aug,Brute Force,IT Services,Low,16
+Dec,Malware,Healthcare,Low,50
+Feb,Phishing,E-commerce,Medium,37
+Apr,Phishing,Healthcare,Medium,8
+Jan,SQL Injection,Education,High,47
+May,DDoS,Government,Critical,26
+Jun,DDoS,E-commerce,Medium,33
+May,Phishing,IT Services,Low,38
+Nov,Phishing,E-commerce,High,32
+Jun,Phishing,Healthcare,Low,26
+May,Malware,Healthcare,High,58
+Aug,Ransomware,Government,Medium,66
+Mar,Malware,Banking,High,43
+Nov,Malware,Banking,Low,15
+Feb,Brute Force,Healthcare,Medium,18
+Dec,Malware,Healthcare,Medium,15
+Oct,Ransomware,Healthcare,Medium,147
+Apr,SQL Injection,Banking,Low,79
+Jan,Malware,Banking,High,19
+Nov,DDoS,Banking,High,30
+Oct,Brute Force,IT Services,Low,9
+Oct,Insider Threat,Healthcare,Low,21
+Oct,Phishing,Healthcare,Low,26
+Feb,Brute Force,Government,Medium,20
+Jun,Ransomware,Banking,Medium,106
+Feb,Phishing,IT Services,Medium,6
+Nov,Malware,E-commerce,Low,19
+Sep,Insider Threat,Banking,Medium,35
+May,Ransomware,Healthcare,Medium,161
+Feb,Malware,E-commerce,Medium,48
+May,DDoS,IT Services,Critical,31
+May,Phishing,Education,Low,16
+Oct,Phishing,Government,High,28
+Sep,Phishing,Banking,Medium,14
+Nov,Phishing,IT Services,Medium,39
+Jul,Phishing,Banking,High,36
+Feb,Phishing,IT Services,High,11
+Oct,DDoS,Government,Critical,30
+Oct,Phishing,Government,Low,24
+Aug,Malware,Education,Low,35
+Oct,Brute Force,Banking,High,8
+Jul,Malware,Banking,Medium,55
+Aug,DDoS,Banking,Low,61
+Jul,Phishing,Banking,Low,26
+Jan,Phishing,E-commerce,Low,19
+Feb,Phishing,Healthcare,High,25
+Jan,Phishing,Banking,Low,19
+Sep,Phishing,IT Services,Medium,26
+May,Phishing,E-commerce,Low,32
+Jul,Phishing,IT Services,Medium,18
+Dec,Phishing,IT Services,Low,31
+Apr,Malware,Banking,Medium,50
+Jun,Phishing,Healthcare,Low,32
+Oct,Malware,E-commerce,High,35
+Apr,Ransomware,Government,Low,162
+Feb,DDoS,Banking,Medium,11
+May,Phishing,E-commerce,High,29
+Mar,SQL Injection,Banking,High,17
+Dec,DDoS,Banking,Medium,17
+Nov,Phishing,Education,Medium,37
+Sep,Brute Force,Education,Medium,14
+Nov,Brute Force,Education,High,24
+Nov,Phishing,Banking,Critical,39
+Mar,Phishing,E-commerce,High,10
+Dec,SQL Injection,Healthcare,Medium,53
+Aug,SQL Injection,Banking,High,66
+Nov,Phishing,E-commerce,Medium,27
+Dec,Phishing,IT Services,Low,29
+May,Malware,E-commerce,Medium,59
+Feb,Ransomware,E-commerce,Critical,196
+Apr,DDoS,Government,Low,14
+Jul,Malware,Education,High,20
+Nov,Malware,Banking,Low,21
+Nov,SQL Injection,Healthcare,Medium,22
+Jan,Phishing,Healthcare,Low,28
+Aug,Phishing,Healthcare,Medium,32
+Jun,DDoS,Government,High,50
+Apr,Brute Force,Education,Medium,8
+Feb,Ransomware,Banking,High,134
+May,Ransomware,Banking,High,121
+Dec,Phishing,Government,Critical,13
+May,Malware,Banking,Low,56
+Aug,Ransomware,E-commerce,Medium,192
+Oct,Phishing,Education,Low,22
+Jun,Phishing,Education,Critical,24
+Dec,Malware,Education,Critical,15
+Dec,Phishing,E-commerce,Medium,16
+Apr,Malware,Healthcare,High,11
+Jul,Phishing,Government,Medium,11
+May,Malware,Education,Medium,25
+May,Phishing,Healthcare,Low,7
+Jan,Brute Force,E-commerce,High,17
+Sep,Ransomware,E-commerce,Low,52
+Jul,DDoS,Government,High,36
+Jan,SQL Injection,E-commerce,High,54
+May,Ransomware,E-commerce,High,178
+Dec,Phishing,Government,Low,12
+Apr,Ransomware,E-commerce,Medium,150
+Mar,Ransomware,Government,Low,173
+Jul,SQL Injection,Government,Medium,62
+Dec,Malware,Government,Low,52
+Apr,Phishing,E-commerce,Critical,8
+Sep,Malware,Banking,Medium,39
+Oct,Malware,E-commerce,Medium,15
+Apr,DDoS,E-commerce,Medium,55
+Oct,Ransomware,Banking,Medium,68
+Jun,Malware,E-commerce,Medium,41
+Sep,Insider Threat,Banking,Medium,28
+Sep,DDoS,Healthcare,Critical,21
+Aug,Phishing,Government,Medium,15
+Feb,Phishing,Banking,Critical,20
+Nov,Phishing,E-commerce,High,5
+May,Phishing,E-commerce,Low,25
+Mar,Phishing,Education,Critical,34
+Jan,Phishing,Banking,Low,17
+Aug,Malware,Healthcare,High,43
+Sep,Phishing,Government,Medium,8
+Jan,Brute Force,IT Services,High,10
+Aug,Phishing,Government,High,35
+Apr,Ransomware,Healthcare,High,108
+Sep,Malware,Government,High,36
+Mar,Insider Threat,Education,Medium,88
+Oct,Phishing,E-commerce,Low,29
+Jun,Malware,Banking,Medium,12
+Dec,Insider Threat,E-commerce,Low,87
+Mar,Brute Force,Education,High,29
+Jun,SQL Injection,IT Services,Medium,34
+Feb,Phishing,Healthcare,Critical,38
+Dec,Phishing,Government,Medium,30
+Nov,DDoS,IT Services,High,14
+Apr,Brute Force,Banking,Low,7
+Sep,Ransomware,IT Services,High,58
+Nov,Ransomware,Government,Critical,165
+Aug,Phishing,Banking,Medium,10
+Aug,SQL Injection,Healthcare,Medium,74
+Apr,Phishing,Government,High,15
+Feb,Malware,Banking,Low,11
+Dec,Malware,Education,Medium,56
+Dec,Ransomware,Healthcare,Medium,157
+Sep,Phishing,Government,Low,13
+May,Phishing,Banking,Medium,25
+Jun,DDoS,E-commerce,Low,33
+Oct,Malware,IT Services,Low,43
+Dec,Ransomware,IT Services,Low,180
+Nov,Phishing,Government,Critical,16
+Oct,Ransomware,Banking,Medium,79
+Sep,Ransomware,E-commerce,Critical,70
+Feb,Phishing,Banking,Medium,32
+Mar,Malware,Banking,Medium,35
+Dec,Phishing,Healthcare,Medium,37
+Sep,Phishing,Education,Medium,25
+Jan,Insider Threat,E-commerce,Low,54
+Feb,Malware,Government,Medium,43
+Sep,SQL Injection,Healthcare,Low,55
+Jan,Phishing,Healthcare,Medium,22
+Mar,DDoS,IT Services,High,67
+Aug,SQL Injection,Healthcare,Low,71
+Oct,Ransomware,Education,Low,72
+Sep,Malware,Banking,High,57
+Apr,Malware,E-commerce,Medium,31
+Oct,Malware,Government,Low,26
+Apr,Brute Force,Banking,Critical,9
+May,SQL Injection,Banking,Low,25
+Oct,Insider Threat,Government,High,34
+Sep,Phishing,Government,Critical,31
+Nov,DDoS,Healthcare,Low,44
+Sep,Brute Force,IT Services,Low,5
+Aug,Phishing,Banking,Low,24
+Feb,Phishing,Healthcare,Medium,20
+Jun,SQL Injection,IT Services,Low,48
+May,Ransomware,Healthcare,High,115
+Apr,Brute Force,Government,Low,7
+Dec,Phishing,Healthcare,Medium,32
+Jun,SQL Injection,Healthcare,Critical,61
+Dec,Phishing,IT Services,High,10
+Sep,Phishing,Healthcare,Medium,13
+Nov,Phishing,E-commerce,Medium,24
+Jul,SQL Injection,Banking,Medium,15
+Aug,DDoS,Banking,Medium,17
+Jul,Ransomware,Banking,Medium,136
+Apr,Malware,Government,Low,12
+Oct,Brute Force,Healthcare,High,8
+May,Malware,E-commerce,Medium,34
+Jan,SQL Injection,Education,Low,61
+Sep,Malware,IT Services,Medium,47
+Mar,Malware,Banking,Medium,24
+Dec,Malware,E-commerce,High,30
+Dec,Malware,E-commerce,High,44
+Dec,SQL Injection,E-commerce,High,71
+Jun,Ransomware,E-commerce,Low,166
+Jan,Phishing,E-commerce,Medium,18
+Dec,Brute Force,Government,Medium,8
+Jul,Malware,Banking,Low,21
+Dec,Ransomware,Banking,Low,194
+Dec,Brute Force,IT Services,High,11
+Nov,DDoS,Government,Low,18
+May,Phishing,E-commerce,Medium,39
+Jun,Brute Force,Education,Low,17
+Nov,DDoS,Banking,Low,24
+May,Malware,Banking,Low,27
+Mar,Phishing,Government,Critical,37
+Aug,SQL Injection,Healthcare,High,20
+Dec,DDoS,Banking,Critical,68
+Oct,Ransomware,Education,Medium,140
+Aug,Brute Force,Banking,Low,6
+Feb,SQL Injection,Education,Medium,60
+Sep,Phishing,Healthcare,Medium,18
+Dec,Malware,E-commerce,High,45
+Mar,Phishing,Healthcare,Low,12
+Aug,SQL Injection,Education,Medium,76
+Nov,Phishing,Banking,Low,39
+Oct,Ransomware,Banking,Medium,196
+Oct,SQL Injection,Healthcare,High,44
+Oct,Brute Force,Education,Medium,18
+Jun,Malware,Government,Medium,29
+May,SQL Injection,Healthcare,Medium,39
+Nov,Phishing,Government,Medium,28
+Nov,Brute Force,E-commerce,High,18
+Nov,Phishing,E-commerce,High,30
+Dec,Malware,Banking,Critical,47
+Aug,SQL Injection,Education,High,36
+Jul,Phishing,Banking,Medium,23
+Nov,Phishing,Banking,High,7
+Sep,DDoS,IT Services,Medium,51
+Oct,DDoS,Banking,Low,28
+Nov,DDoS,Education,High,18
+Dec,DDoS,Government,Low,37
+May,Ransomware,Government,Critical,120
+Jun,Phishing,Education,Medium,18
+Feb,Malware,Banking,Medium,18
+Aug,Phishing,Healthcare,High,23
+Jan,Brute Force,Education,High,19
+Jul,Ransomware,Banking,Medium,191
+Aug,Malware,Healthcare,Medium,47
+May,Malware,Banking,Low,45
+Aug,Insider Threat,Banking,Medium,59
+Jan,Phishing,Healthcare,Low,21
+Jan,Ransomware,Banking,High,79
+Nov,Ransomware,Education,Medium,58
+Jun,DDoS,Government,High,42
+Mar,Phishing,E-commerce,Low,29
+Aug,Brute Force,Banking,Low,18
+Oct,Brute Force,Banking,High,15
+Apr,Ransomware,Banking,Low,102
+Sep,DDoS,Government,Low,44
+Feb,Brute Force,Government,Low,13
+Jan,DDoS,Banking,Critical,68
+Aug,Phishing,IT Services,High,18
+Aug,Ransomware,Banking,Medium,90
+Sep,DDoS,Education,Low,13
+Oct,Malware,Government,Medium,13
+Dec,DDoS,E-commerce,High,37
+Aug,Brute Force,Government,High,12
+May,Brute Force,E-commerce,Low,6
+Nov,Malware,Healthcare,Low,50
+May,Phishing,E-commerce,Low,26
+Jul,Insider Threat,Banking,High,60
+Feb,SQL Injection,E-commerce,High,69
+Jan,Phishing,Education,Low,20
+Dec,Brute Force,E-commerce,Low,21
+Nov,Brute Force,Education,Low,20
+Oct,Ransomware,Government,Critical,61
+Jun,Ransomware,Education,Low,84
+Mar,Malware,Government,High,20
+Mar,Phishing,Banking,Medium,25
+Apr,Malware,Banking,Medium,30
+Aug,SQL Injection,Banking,Low,62
+Oct,Phishing,Banking,Low,24
+Sep,Malware,E-commerce,Medium,46
+May,Malware,Banking,High,12
+Dec,Ransomware,IT Services,Medium,186
+Oct,Brute Force,Healthcare,Medium,8
+Aug,Malware,Banking,Low,44
+Sep,Malware,E-commerce,Critical,26
+Jun,DDoS,Government,High,43
+Apr,Malware,Education,Low,33
+Jun,Phishing,Education,Critical,36
+Oct,Malware,Government,Medium,10
+Jan,Phishing,Banking,Medium,12
+Feb,Phishing,IT Services,High,27
+Jan,Ransomware,IT Services,High,125
+Jan,Malware,Government,High,21
+Nov,Brute Force,Banking,Low,18
+Oct,Malware,Government,Medium,56
+Jul,Ransomware,Banking,Critical,64
+Feb,DDoS,Banking,Low,50
+Jul,Phishing,Healthcare,Medium,23
+Jul,DDoS,Education,Medium,35
+Mar,Phishing,E-commerce,Medium,33
+Jul,Insider Threat,Government,Medium,41
+Jun,Phishing,Government,Critical,25
+Sep,Malware,Healthcare,Low,47
+Sep,Phishing,Healthcare,Low,24
+Jan,Insider Threat,Healthcare,Low,48
+Jun,Ransomware,IT Services,High,181
+Sep,Ransomware,Banking,Medium,104
+Jul,Phishing,E-commerce,Low,11
+Nov,SQL Injection,Education,High,42
+Sep,Phishing,Healthcare,High,8
+Mar,Brute Force,Government,High,26
+Feb,Phishing,Education,Critical,16
+Sep,Phishing,E-commerce,Low,7
+Jan,Phishing,IT Services,High,26
+Aug,Malware,Healthcare,Medium,53
+Dec,Ransomware,Healthcare,High,140
+Aug,Phishing,Education,High,5
+Jun,SQL Injection,IT Services,High,52
+Sep,Malware,Banking,High,15
+Jul,Ransomware,Government,Low,194
+Aug,Malware,Government,Medium,21
+Dec,Malware,Government,Critical,15
+Jun,Ransomware,Banking,Critical,76
+Dec,Phishing,Government,Low,12
+Dec,Phishing,IT Services,Low,23
+Apr,Brute Force,Banking,Low,14
+Feb,Insider Threat,Banking,High,84
+Feb,Malware,IT Services,High,38
+Jan,Phishing,Banking,Low,39
+Feb,DDoS,E-commerce,Medium,49
+Sep,Malware,Education,High,23
+Feb,Phishing,Banking,High,39
+May,Phishing,E-commerce,Medium,24
+Nov,DDoS,Healthcare,Medium,65
+Jan,DDoS,Education,Medium,58
+Nov,Phishing,Healthcare,Low,17
+May,Phishing,Education,Medium,12
+Feb,Phishing,Banking,High,24
+Oct,DDoS,Healthcare,High,69
+Sep,Phishing,IT Services,Medium,37
+Nov,Phishing,Healthcare,High,30
+Oct,SQL Injection,Government,Low,53
+Nov,Phishing,Healthcare,Medium,25
+May,DDoS,E-commerce,Low,62
+Mar,Phishing,Banking,Low,13
+Oct,Phishing,IT Services,High,28
+Nov,Phishing,Education,Critical,21
+Dec,DDoS,Banking,Low,33
+Jun,Brute Force,Banking,Medium,25
+Jun,SQL Injection,Banking,High,65
+Oct,Malware,Education,Low,48
+Jun,DDoS,Healthcare,Medium,64
+Dec,Phishing,E-commerce,High,17
+Nov,Malware,Healthcare,Medium,20
+Jul,Brute Force,Banking,Low,18
+Oct,Phishing,Government,Medium,23
+Oct,Phishing,Government,High,15
+Feb,Phishing,Banking,Medium,17
+Dec,Phishing,Banking,Low,5
+Jul,Phishing,Banking,High,23
+Nov,Ransomware,Government,Low,125
+May,Malware,Government,High,17
+Dec,Brute Force,Education,Low,12
+Jun,SQL Injection,E-commerce,Critical,75
+Jan,Malware,E-commerce,Medium,54
+Dec,Phishing,Education,Medium,16
+Feb,Malware,E-commerce,Low,57
+May,Ransomware,Banking,Medium,94
+Dec,Phishing,Banking,High,30
+Dec,DDoS,Healthcare,Critical,48
+Aug,Malware,Banking,Medium,37
+Sep,Ransomware,Education,Medium,57
+Jul,Malware,IT Services,High,34
+May,Malware,Banking,High,36
+May,Insider Threat,Banking,Medium,65
+Sep,SQL Injection,Education,Medium,44
+Oct,Phishing,IT Services,Medium,27
+Nov,Brute Force,Healthcare,High,21
+Oct,Ransomware,Education,Low,133
+Feb,Brute Force,Banking,Medium,22
+Jul,SQL Injection,Banking,Medium,32
+Jan,Malware,IT Services,High,11
+Aug,Phishing,IT Services,Low,8
+Jul,Phishing,Banking,Medium,34
+Nov,Ransomware,IT Services,Medium,176
+Jun,DDoS,Government,Medium,45
+Feb,Phishing,E-commerce,Low,22
+Mar,Phishing,Education,Medium,23
+Oct,SQL Injection,Education,Medium,42
+Sep,Insider Threat,Education,Medium,59
+Feb,Ransomware,Government,Medium,133
+Feb,Phishing,Banking,High,37
+Oct,Phishing,Banking,High,16
+Feb,Phishing,Healthcare,Low,19
+Nov,Brute Force,Government,High,13
+Oct,Phishing,Banking,Medium,6
+Feb,Ransomware,Government,Low,78
+Feb,Phishing,IT Services,Low,14
+Dec,Ransomware,Banking,Medium,100
+Jun,DDoS,Government,High,20
+Jun,SQL Injection,Healthcare,High,24
+Nov,Phishing,E-commerce,High,18
+Dec,Phishing,Banking,Medium,22
+Dec,Phishing,Government,Medium,13
+Oct,Brute Force,E-commerce,Low,29
+Jun,Brute Force,IT Services,Medium,11
+Feb,Ransomware,Government,Medium,77
+Oct,DDoS,Education,Low,12
+Aug,DDoS,Government,Low,29
+Jul,Phishing,E-commerce,Medium,10
+Dec,Brute Force,Education,High,25
+Feb,Malware,Banking,Critical,11
+Jul,Malware,IT Services,Critical,38
+Jan,Ransomware,Government,Medium,180
+Jul,Phishing,Government,Medium,20
+Jan,Phishing,Banking,Medium,34
+Feb,DDoS,Government,High,49
+Feb,Phishing,Healthcare,Low,6
+Sep,DDoS,Government,Medium,26
+Oct,Phishing,Banking,High,16
+Aug,Malware,Government,Medium,44
+Dec,Malware,IT Services,Medium,52
+Jun,Malware,Banking,Medium,10
+May,DDoS,IT Services,Low,64
+Nov,Malware,Healthcare,Medium,54
+Apr,Ransomware,E-commerce,Medium,150
+Dec,Malware,E-commerce,Low,30
+Jan,DDoS,Education,Low,58
+Dec,Brute Force,Government,High,29
+Jan,DDoS,E-commerce,Low,32
+Dec,Phishing,Healthcare,Medium,28
+Aug,Phishing,Healthcare,Low,32
+Dec,Phishing,Government,Critical,25
+Feb,Ransomware,E-commerce,Low,156
+Aug,Phishing,E-commerce,Medium,22
+Dec,Ransomware,E-commerce,High,148
+Aug,Ransomware,Healthcare,High,168
+Sep,Malware,E-commerce,Low,18
+Oct,SQL Injection,Banking,High,67
+Jul,Phishing,Education,Medium,34
+Sep,Phishing,Banking,Medium,38
+Aug,DDoS,Healthcare,Low,41
+Dec,Ransomware,Healthcare,Low,128
+Jan,DDoS,Healthcare,High,50
+May,Malware,Government,Medium,32
+Dec,Phishing,Healthcare,Medium,15
+Dec,SQL Injection,Healthcare,High,62
+Jul,SQL Injection,Banking,High,46
+Sep,DDoS,Healthcare,Low,67
+May,Phishing,Banking,Medium,37
+Mar,Ransomware,Banking,Low,83
+Jul,Malware,Government,High,37
+Jun,Phishing,Government,High,11
+Aug,Brute Force,Government,Critical,8
+Feb,Phishing,Education,Low,5
+Dec,Insider Threat,Healthcare,Low,84
+Dec,Malware,E-commerce,Low,56
